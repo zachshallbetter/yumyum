@@ -2,15 +2,16 @@
 
 ## Installation
 
-To install the YumYum Animation Library in your project, run:
+The package `@snackstudio/yumyum` is not yet published to npm. Build it from source:
 
 ```bash
-npm install @snackstudio/yumyum
-# or
-pnpm add @snackstudio/yumyum
-# or
-yarn add @snackstudio/yumyum
+git clone https://github.com/zachshallbetter/yumyum.git
+cd yumyum
+pnpm install
+pnpm build:lib   # writes the library to dist/
 ```
+
+The examples below import from `@snackstudio/yumyum`, the package name in `package.json`; until it is published, point your bundler at the built `dist/` folder.
 
 ## Quick Start
 
