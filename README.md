@@ -16,9 +16,16 @@ For complete usage instructions and API details, see the [documentation](docs/in
 
 ## Installation
 
+The package `@snackstudio/yumyum` is not yet published to npm. Build it from source:
+
 ```bash
-npm install @snackstudio/yumyum
+git clone https://github.com/zachshallbetter/yumyum.git
+cd yumyum
+pnpm install
+pnpm build:lib   # writes the library to dist/
 ```
+
+The examples below import from `@snackstudio/yumyum`, the package name in `package.json`; until it is published, point your bundler at the built `dist/` folder.
 
 ## Quick Start
 
@@ -90,7 +97,7 @@ function App() {
 | `autoEat` | `boolean` | `true` | Toggle automatic eating |
 | `interval` | `number` | `200` | Auto-eat interval in ms |
 | `biteSizeScale` | `number` | `1` | Multiplier for bite size |
-| `biteRoundness` | `number` | `0.9` | 0 (jagged) to 1 (smooth) |
+| `biteRoundness` | `number` | `0.8` | 0 (jagged) to 1 (smooth) |
 | `gravity` | `number` | `0.2` | Crumb downward force |
 | `drag` | `number` | `0.96` | Crumb air resistance |
 | `drillInBias` | `number` | `0.2` | 0 (peel) to 1 (drill) |
