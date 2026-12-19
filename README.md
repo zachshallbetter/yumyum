@@ -1,6 +1,8 @@
 # YumYum Animation Library
 
-A style-agnostic, low-dependency library for creating interactive eating animations, progress loaders, and dynamic deletion transitions. It works with both **React** and **Vanilla JavaScript** in any styling environment (no Tailwind CSS required).
+**Add eating animations, progress loaders, and deletion transitions to a web interface.** The library works with React and vanilla JavaScript and leaves styling to the project.
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 For complete usage instructions and API details, see the [documentation](docs/index.md).
 
